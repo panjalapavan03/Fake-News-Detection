@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+models/*.joblib
+.streamlit/secrets.toml
+.DS_Store
+models/metrics.json
+dataset/*.csv
